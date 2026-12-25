@@ -1,4 +1,4 @@
 # Write your MySQL query statement below
-SELECT p.product_id
-FROM Products p
-WHERE p.low_fats='Y' AND p.recyclable='Y'
+Select Product_id
+From Products
+Where Low_fats ='y' and recyclable = 'y'
